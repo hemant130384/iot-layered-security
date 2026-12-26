@@ -4,9 +4,18 @@
 
 This repository accompanies the manuscript and contains available experiment code, selected result artifacts, and supporting documentation.
 
+## Final Manuscript
+
+The revised manuscript, including the Zenodo repository DOI, is available in the following formats:
+
+- [Download Manuscript (Word)](iot-layered-security_Final_Manuscript_DOI.docx)
+- [Download Manuscript (PDF)](iot-layered-security_Final_Manuscript_DOI.pdf)
+
+**Zenodo DOI:** [10.5281/zenodo.25650094](https://doi.org/10.5281/zenodo.25650094)
+
 ## Repository structure
 
-- `manuscript/` — final Word and PDF manuscript files.
+- Root directory — final Word and PDF manuscript files.
 - `src/` — available experiment and audit scripts.
 - `notebooks/` — supplied model-experiment notebook.
 - `reported_results/` — selected result tables.

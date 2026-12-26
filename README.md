@@ -8,8 +8,8 @@ This repository accompanies the manuscript and contains available experiment cod
 
 The revised manuscript, including the Zenodo repository DOI, is available in the following formats:
 
-- [Download Manuscript (Word)](https://raw.githubusercontent.com/hemant130384/iot-layered-security/main/iot-layered-security_Final_Manuscript_DOI.docx)
-- [Download Manuscript (PDF)](https://raw.githubusercontent.com/hemant130384/iot-layered-security/main/iot-layered-security_Final_Manuscript_DOI.pdf)
+- [Download Manuscript (WORD)](https://raw.githubusercontent.com/hemant130384/iot-layered-security/main/iot-layered-security_Final_Manuscript.docx)
+- [Download Manuscript (PDF)](https://raw.githubusercontent.com/hemant130384/iot-layered-security/main/iot-layered-security_Final_Manuscript.pdf)
 
 **Zenodo DOI:** [10.5281/zenodo.25650094](https://doi.org/10.5281/zenodo.25650094)
 

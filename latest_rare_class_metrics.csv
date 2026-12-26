@@ -1,0 +1,3 @@
+class,precision,recall,f1,support
+Fingerprinting,0.3761,0.9362,0.5366,47
+MITM,0.1244,1.0000,0.2213,52

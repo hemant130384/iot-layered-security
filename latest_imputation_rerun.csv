@@ -1,0 +1,4 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,test_records,notes
+Logistic Regression,0.4974,0.4722,0.6783,0.4645,88768,"Author-supplied latest imputation-enabled rerun summary"
+Random Forest,0.9819,0.8478,0.9378,0.8617,88768,"Best latest rerun by accuracy and macro-F1; provenance package incomplete"
+Extra Trees,0.9804,0.8396,0.9202,0.8509,88768,"Author-supplied latest imputation-enabled rerun summary"
